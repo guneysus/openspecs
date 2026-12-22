@@ -10,23 +10,9 @@
   "plugins": [
     {
       "name": "openspecs",
-      "source": ".",
+      "source": "plugins/openspecs",
       "description": "Navigate the Microsoft Open Specifications (Windows Protocols) corpus locally: parse protocol message formats, look up wire-format field definitions, trace state machines and sequencing rules, and cross-reference related MS-* specifications.",
-      "version": "1.0.0",
-      "author": {
-        "name": "awakecoding",
-        "url": "https://github.com/awakecoding"
-      },
-      "homepage": "https://github.com/awakecoding/openspecs",
-      "repository": "https://github.com/awakecoding/openspecs",
-      "keywords": [
-        "microsoft",
-        "open-specifications",
-        "windows-protocols",
-        "protocols",
-        "wire-format",
-        "skills"
-      ]
+      "version": "1.0.0"
     }
   ]
 }
