@@ -17,6 +17,6 @@
     "skills"
   ],
   "skills": [
-    "skills/windows-protocols"
+    "../../skills/windows-protocols"
   ]
 }
